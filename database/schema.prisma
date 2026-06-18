@@ -1,0 +1,39 @@
+datasource db {
+  provider = "postgresql"
+  url      = env("DATABASE_URL")
+}
+
+generator client {
+  provider = "prisma-client-js"
+}
+
+model Generation {
+  id            String     @id @default(uuid())
+  driver        String
+  supervisor    String
+  input_data    Json       // Stores JSON object with: route, vehicleNo, delays, notes, comments, deliveryStatus, etc.
+  ai_output     String     @db.Text
+  created_at    DateTime   @default(now())
+  response_time Int        // Generation duration in milliseconds
+  feedback      Feedback[]
+
+  @@map("generations")
+}
+
+model Feedback {
+  id            String     @id @default(uuid())
+  generation_id String
+  rating        Int        // 1-5 Star Rating (or Thumbs up=5 / Thumbs down=1 mapping)
+  comment       String?    @db.Text
+  generation    Generation @relation(fields: [generation_id], references: [id], onDelete: Cascade)
+
+  @@map("feedback")
+}
+
+model Template {
+  id      String @id @default(uuid())
+  title   String
+  content Json   // Pre-filled form content: driverName, supervisorName, tripDate, vehicleNumber, route, deliveryStatus, tripIssues, delays, deliveryNotes
+
+  @@map("templates")
+}

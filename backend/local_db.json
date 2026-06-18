@@ -1,0 +1,155 @@
+{
+  "generations": [
+    {
+      "id": "f9l593z-1wishwa",
+      "driver": "Rajesh Kumar",
+      "supervisor": "Amit Sharma",
+      "input_data": {
+        "driverName": "Rajesh Kumar",
+        "supervisorName": "Amit Sharma",
+        "tripDate": "2026-06-12",
+        "vehicleNumber": "MH-12-PQ-9876",
+        "route": "Mumbai Port to Pune Warehouse",
+        "deliveryStatus": "Completed",
+        "tripIssues": "Traffic delays near toll plaza",
+        "delays": "45 mins at toll plaza",
+        "deliveryNotes": "Cargo seals checked and verified on arrival",
+        "additionalComments": ""
+      },
+      "ai_output": "### 1. Executive Summary\nThe daily transit route for vehicle **MH-12-PQ-9876** operated by driver **Rajesh Kumar** was completed under the supervision of **Amit Sharma**. Overall operational status was logged as **Completed**. The trip encountered minor logistics anomalies, which were mitigated by standard route management.\n\n### 2. Trip Overview\n- **Driver Name:** Rajesh Kumar\n- **Supervisor Name:** Amit Sharma\n- **Trip Date:** 2026-06-12\n- **Vehicle Number:** MH-12-PQ-9876\n- **Route:** Mumbai Port to Pune Warehouse\n- **Delivery Status:** Completed\n\n### 3. Key Issues\n- **Reported Issues:** Traffic delays near toll plaza\n- *Operational Friction:* Secondary delays were caused by local highway bottlenecks.\n\n### 4. Delays\n- **En-route Delays:** 45 mins at toll plaza\n- *Logistics Impact:* Delays resulted in shift adjustments but did not breach core service level agreements (SLAs).\n\n### 5. Operational Risks\n- **Safety Risk:** Low. Driver adhered to speed and route parameters.\n- **Client Satisfaction Risk:** Low, assuming final status is \"Completed\".\n- **Compliance Risk:** No documentation or security seal issues were reported.\n\n### 6. Recommended Actions\n- **Operations Team:** Optimize scheduled departure times to avoid predictable peak congestion windows on the Mumbai Port to Pune Warehouse route.\n- **Maintenance Team:** Conduct pre-trip tire and pressure inspections on MH-12-PQ-9876.\n- **Driver:** Continue logging all toll gate durations and fuel stops accurately.\n\n### 7. Final Remarks\nThe trip operated by Rajesh Kumar on 2026-06-12 was finalized in a satisfactory manner. While en-route bottlenecks occurred, the overall delivery status remained within acceptable HK Shipping parameters.",
+      "response_time": 820,
+      "created_at": "2026-06-15T05:15:36.751Z"
+    },
+    {
+      "id": "bpptt71-tk6ve2p",
+      "driver": "Rajesh Kumar",
+      "supervisor": "Amit Sharma",
+      "input_data": {
+        "driverName": "Rajesh Kumar",
+        "supervisorName": "Amit Sharma",
+        "tripDate": "2026-06-12",
+        "vehicleNumber": "MH-12-PQ-9876",
+        "route": "Mumbai Port to Pune Warehouse",
+        "deliveryStatus": "Completed",
+        "tripIssues": "Traffic delays near toll plaza",
+        "delays": "45 mins at toll plaza",
+        "deliveryNotes": "Cargo seals checked and verified on arrival",
+        "additionalComments": ""
+      },
+      "ai_output": "### 1. Executive Summary\nThe daily transit route for vehicle **MH-12-PQ-9876** operated by driver **Rajesh Kumar** was completed under the supervision of **Amit Sharma**. Overall operational status was logged as **Completed**. The trip encountered minor logistics anomalies, which were mitigated by standard route management.\n\n### 2. Trip Overview\n- **Driver Name:** Rajesh Kumar\n- **Supervisor Name:** Amit Sharma\n- **Trip Date:** 2026-06-12\n- **Vehicle Number:** MH-12-PQ-9876\n- **Route:** Mumbai Port to Pune Warehouse\n- **Delivery Status:** Completed\n\n### 3. Key Issues\n- **Reported Issues:** Traffic delays near toll plaza\n- *Operational Friction:* Secondary delays were caused by local highway bottlenecks.\n\n### 4. Delays\n- **En-route Delays:** 45 mins at toll plaza\n- *Logistics Impact:* Delays resulted in shift adjustments but did not breach core service level agreements (SLAs).\n\n### 5. Operational Risks\n- **Safety Risk:** Low. Driver adhered to speed and route parameters.\n- **Client Satisfaction Risk:** Low, assuming final status is \"Completed\".\n- **Compliance Risk:** No documentation or security seal issues were reported.\n\n### 6. Recommended Actions\n- **Operations Team:** Optimize scheduled departure times to avoid predictable peak congestion windows on the Mumbai Port to Pune Warehouse route.\n- **Maintenance Team:** Conduct pre-trip tire and pressure inspections on MH-12-PQ-9876.\n- **Driver:** Continue logging all toll gate durations and fuel stops accurately.\n\n### 7. Final Remarks\nThe trip operated by Rajesh Kumar on 2026-06-12 was finalized in a satisfactory manner. While en-route bottlenecks occurred, the overall delivery status remained within acceptable HK Shipping parameters.",
+      "response_time": 813,
+      "created_at": "2026-06-15T05:19:47.001Z"
+    },
+    {
+      "id": "sd3943j-rncertt",
+      "driver": "ranjeeth kumar ",
+      "supervisor": "rangith",
+      "input_data": {
+        "driverName": "ranjeeth kumar ",
+        "supervisorName": "rangith",
+        "tripDate": "2026-06-15",
+        "vehicleNumber": "1234567890",
+        "route": "Hyderabad to chenni ",
+        "deliveryStatus": "Completed",
+        "tripIssues": "",
+        "delays": "",
+        "deliveryNotes": "",
+        "additionalComments": ""
+      },
+      "ai_output": "### 1. Executive Summary\nThe daily transit route for vehicle **1234567890** operated by driver **ranjeeth kumar ** was completed under the supervision of **rangith**. Overall operational status was logged as **Completed**. The trip encountered minor logistics anomalies, which were mitigated by standard route management.\n\n### 2. Trip Overview\n- **Driver Name:** ranjeeth kumar \n- **Supervisor Name:** rangith\n- **Trip Date:** 2026-06-15\n- **Vehicle Number:** 1234567890\n- **Route:** Hyderabad to chenni \n- **Delivery Status:** Completed\n\n### 3. Key Issues\n- **Reported Issues:** No operational or mechanical issues were logged by the driver.\n- *Operational Friction:* Secondary delays were caused by local highway bottlenecks.\n\n### 4. Delays\n- **En-route Delays:** None reported.\n- *Logistics Impact:* Delays resulted in shift adjustments but did not breach core service level agreements (SLAs).\n\n### 5. Operational Risks\n- **Safety Risk:** Low. Driver adhered to speed and route parameters.\n- **Client Satisfaction Risk:** Low, assuming final status is \"Completed\".\n- **Compliance Risk:** No documentation or security seal issues were reported.\n\n### 6. Recommended Actions\n- **Operations Team:** Optimize scheduled departure times to avoid predictable peak congestion windows on the Hyderabad to chenni  route.\n- **Maintenance Team:** Conduct pre-trip tire and pressure inspections on 1234567890.\n- **Driver:** Continue logging all toll gate durations and fuel stops accurately.\n\n### 7. Final Remarks\nThe trip operated by ranjeeth kumar  on 2026-06-15 was finalized in a satisfactory manner. While en-route bottlenecks occurred, the overall delivery status remained within acceptable HK Shipping parameters.",
+      "response_time": 816,
+      "created_at": "2026-06-15T07:01:21.697Z"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "3aoudva-kvkz4cw",
+      "generation_id": "f9l593z-1wishwa",
+      "rating": 5,
+      "comment": "AI parsed operational points perfectly."
+    },
+    {
+      "id": "rpri42y-l8qxyd6",
+      "generation_id": "bpptt71-tk6ve2p",
+      "rating": 5,
+      "comment": "AI parsed operational points perfectly."
+    }
+  ],
+  "templates": [
+    {
+      "id": "template-1",
+      "title": "Monsoon Delays on Route NH4",
+      "content": {
+        "driverName": "Rajesh Kumar",
+        "supervisorName": "Amit Sharma",
+        "tripDate": "2026-06-15",
+        "vehicleNumber": "MH-12-PQ-9876",
+        "route": "Mumbai Port to Pune Warehouse",
+        "deliveryStatus": "Partially Completed",
+        "tripIssues": "Heavy monsoon rains starting at Lonavala. Waterlogging on the highway lanes reduced speed to 20 km/h.",
+        "delays": "Lonavala Bypass (Monsoon congestion - 180 mins), Khalapur Toll Plaza (waterlogging - 40 mins)",
+        "deliveryNotes": "Cargo remains sealed. Delivered 70% of shipment; remaining rescheduled due to warehouse closure after midnight."
+      }
+    },
+    {
+      "id": "template-2",
+      "title": "Mechanical Breakdown - Tire Blowout",
+      "content": {
+        "driverName": "Sanjay Singh",
+        "supervisorName": "Karan Johar",
+        "tripDate": "2026-06-14",
+        "vehicleNumber": "DL-01-AB-1234",
+        "route": "Delhi Terminal 3 to Jaipur Industrial Area",
+        "deliveryStatus": "Completed",
+        "tripIssues": "Rear-left tire blowout near Kotputli. Had to wait for the mobile maintenance squad to arrive with a replacement tire.",
+        "delays": "Kotputli Highway (Waiting for service vehicle & tire replacement - 120 mins)",
+        "deliveryNotes": "Seals verified and found intact. Consignment delivered in good condition after tire replacement."
+      }
+    },
+    {
+      "id": "template-3",
+      "title": "Customs Hold at State Border",
+      "content": {
+        "driverName": "Gurcharan Singh",
+        "supervisorName": "Baldev Singh",
+        "tripDate": "2026-06-13",
+        "vehicleNumber": "HR-55-XY-5678",
+        "route": "Amritsar Hub to Delhi Border Checkpoint",
+        "deliveryStatus": "Pending",
+        "tripIssues": "Mismatch in the digital e-way bill description of cargo weight. Border customs officials held the vehicle for physical verification.",
+        "delays": "Shambhu Border Toll Checkpoint (Customs documents audit - 240 mins)",
+        "deliveryNotes": "Vehicle is currently parked at the customs yard. Supervisor is coordinating with compliance team to resolve the e-way bill discrepancies."
+      }
+    },
+    {
+      "id": "template-4",
+      "title": "Traffic Gridlock & Toll Plaza Accident",
+      "content": {
+        "driverName": "Vijay Prasad",
+        "supervisorName": "Ramesh Nair",
+        "tripDate": "2026-06-12",
+        "vehicleNumber": "KA-03-MM-7788",
+        "route": "Chennai Port to Bangalore Electronic City",
+        "deliveryStatus": "Completed",
+        "tripIssues": "Major multi-vehicle collision near Hosur Toll Plaza blocked three lanes, causing a 5-kilometer gridlock.",
+        "delays": "Hosur Toll Plaza (Traffic accident clearing - 90 mins), Electronic City flyover entrance (heavy rush hour traffic - 30 mins)",
+        "deliveryNotes": "Client was notified in advance of the delay. Delivery completed within the extended SLA window."
+      }
+    },
+    {
+      "id": "template-5",
+      "title": "Smooth Run - Minor Warehouse Delay",
+      "content": {
+        "driverName": "Arjun Rao",
+        "supervisorName": "Ramesh Nair",
+        "tripDate": "2026-06-11",
+        "vehicleNumber": "KA-51-ZZ-9900",
+        "route": "Bangalore Hub to Chennai Port",
+        "deliveryStatus": "Completed",
+        "tripIssues": "No major en-route issues. Minor waiting time at Chennai warehouse dock due to a queue of outgoing container vehicles.",
+        "delays": "Chennai Warehouse Dock 4 (Unloading queue - 25 mins)",
+        "deliveryNotes": "Empty container successfully returned to port authority. Pre-trip and post-trip vehicle checklist fully filled and signed."
+      }
+    }
+  ]
+}
